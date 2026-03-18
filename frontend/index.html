@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OmniAssist AI - Intelligent Voice Assistant</title>
+    <meta name="description" content="A voice-enabled intelligent system assistant MVP.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar for Reminders -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Reminders</h2>
+            </div>
+            <ul id="reminder-list" class="reminder-list">
+                <!-- Reminders will be injected here -->
+            </ul>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-container">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h1>OmniAssist UI</h1>
+                    <span id="status-indicator" class="status-indicator">Idle</span>
+                </div>
+            </header>
+            
+            <div id="chat-messages" class="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message assistant">
+                    <div class="message-content">Hello! I'm OmniAssist. Try saying "Open YouTube" or "Set reminder for meeting". Click the mic to start.</div>
+                </div>
+            </div>
+
+            <footer class="chat-input-area">
+                <button id="mic-btn" class="mic-btn" aria-label="Microphone">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" class="mic-icon"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>
+                </button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
